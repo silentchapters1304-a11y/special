@@ -1,0 +1,514 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Ma'am Ayesha 💜</title>
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+
+body{
+font-family:'Trebuchet MS',sans-serif;
+background:linear-gradient(135deg,#160b2b,#45206d,#24113f);
+color:white;
+min-height:100vh;
+overflow-x:hidden;
+}
+
+body:before{
+content:"";
+position:fixed;
+inset:0;
+background-image:radial-gradient(#fff 1px,transparent 1px);
+background-size:45px 45px;
+opacity:.2;
+animation:stars 30s linear infinite;
+pointer-events:none;
+}
+
+@keyframes stars{
+to{background-position:200px 300px}
+}
+
+.wrap{
+min-height:100vh;
+display:flex;
+flex-direction:column;
+align-items:center;
+padding:18px 14px;
+position:relative;
+z-index:1;
+}
+
+.top{
+width:min(850px,100%);
+display:flex;
+justify-content:space-between;
+font-size:12px;
+letter-spacing:2px;
+color:#dfc6ff;
+}
+
+.progress{
+width:min(850px,100%);
+height:5px;
+background:#ffffff20;
+margin:18px 0;
+border-radius:20px;
+overflow:hidden;
+}
+
+.fill{
+height:100%;
+width:20%;
+background:linear-gradient(90deg,#a56bf0,#f4c8f7);
+transition:.5s;
+}
+
+main{
+width:min(850px,100%);
+flex:1;
+display:flex;
+align-items:center;
+justify-content:center;
+}
+
+.page{
+display:none;
+width:100%;
+animation:enter .7s ease;
+}
+
+.page.active{display:block}
+
+@keyframes enter{
+from{opacity:0;transform:translateY(25px)}
+to{opacity:1;transform:translateY(0)}
+}
+
+.panel{
+background:#ffffff10;
+border:1px solid #e6caff40;
+border-radius:28px;
+padding:clamp(25px,6vw,55px);
+text-align:center;
+backdrop-filter:blur(12px);
+box-shadow:0 20px 70px #0005;
+}
+
+.eyebrow{
+color:#d8baff;
+font-size:12px;
+letter-spacing:3px;
+margin-bottom:20px;
+}
+
+h1{
+font-size:clamp(35px,8vw,65px);
+background:linear-gradient(120deg,#fff,#e1c7ff,#ffdafa);
+-webkit-background-clip:text;
+color:transparent;
+margin-bottom:20px;
+}
+
+h2{
+font-size:clamp(28px,6vw,45px);
+color:#f4eaff;
+margin-bottom:20px;
+}
+
+p{
+font-size:clamp(15px,4vw,19px);
+line-height:1.8;
+color:#e4d7f4;
+margin:15px auto;
+max-width:650px;
+}
+
+.art{
+font-size:clamp(70px,18vw,120px);
+display:block;
+margin:20px;
+animation:bob 3s ease-in-out infinite;
+filter:drop-shadow(0 0 20px #c49aff);
+}
+
+@keyframes bob{
+50%{transform:translateY(-10px)}
+}
+
+.btn{
+border:1px solid #e8d4ff70;
+color:white;
+background:linear-gradient(120deg,#8a52cc,#6841a9);
+padding:15px 25px;
+border-radius:50px;
+font-size:16px;
+font-weight:bold;
+cursor:pointer;
+box-shadow:0 8px 25px #8b54c944;
+transition:.3s;
+}
+
+.btn:hover{transform:translateY(-3px)}
+
+.controls{
+width:min(850px,100%);
+display:flex;
+justify-content:space-between;
+padding-top:20px;
+gap:12px;
+}
+
+.envelope{
+width:min(280px,75vw);
+height:170px;
+margin:25px auto;
+background:linear-gradient(140deg,#c6a3f7,#8b5bc6);
+border-radius:15px;
+display:grid;
+place-items:center;
+box-shadow:0 15px 40px #0005;
+}
+
+.seal{
+width:65px;
+height:65px;
+border-radius:50%;
+background:#f7e8ff;
+color:#70439b;
+display:grid;
+place-items:center;
+font-size:28px;
+}
+
+.letter{
+background:#f5eaff;
+color:#42235d;
+border-radius:20px;
+padding:25px;
+text-align:left;
+max-width:650px;
+margin:auto;
+}
+
+.letter h3{
+font-size:25px;
+color:#6e3fa2;
+margin-bottom:15px;
+}
+
+.letter p{color:#4c3064}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:12px;
+margin:25px 0;
+}
+
+.card{
+background:#ffffff10;
+border:1px solid #ffffff20;
+border-radius:18px;
+padding:20px 10px;
+}
+
+.card span{font-size:30px}
+.card b{display:block;margin-top:10px}
+
+.final{
+border:1px solid #e8d2ff70;
+background:linear-gradient(145deg,#6e4399aa,#311750cc);
+border-radius:25px;
+padding:25px;
+}
+
+.final h2{color:#ffe5a6}
+
+.quote{
+font-size:clamp(22px,5vw,32px);
+font-weight:bold;
+line-height:1.5;
+}
+
+.share{
+margin-top:25px;
+display:flex;
+gap:12px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.musicBtn{
+position:fixed;
+right:15px;
+top:15px;
+z-index:100;
+border:1px solid #e5caff60;
+background:#5d3489dd;
+color:white;
+padding:12px 17px;
+border-radius:30px;
+backdrop-filter:blur(10px);
+box-shadow:0 0 20px #a36bdb55;
+cursor:pointer;
+font-size:14px;
+}
+
+footer{
+text-align:center;
+font-size:11px;
+color:#bda5d8;
+padding:20px;
+letter-spacing:1px;
+}
+
+.petal{
+position:fixed;
+pointer-events:none;
+font-size:20px;
+animation:floatUp linear infinite;
+opacity:.7;
+z-index:0;
+}
+
+@keyframes floatUp{
+0%{transform:translateY(110vh) rotate(0);opacity:0}
+20%{opacity:.8}
+100%{transform:translateY(-15vh) rotate(360deg);opacity:0}
+}
+
+@media(max-width:600px){
+.panel{padding:25px 18px;border-radius:24px}
+.cards{grid-template-columns:1fr}
+.card{display:flex;align-items:center;gap:15px;text-align:left}
+.card b{margin:0}
+.controls .btn{padding:13px 18px;font-size:14px}
+.letter{padding:20px}
+}
+</style>
+</head>
+
+<body>
+
+<!-- BACKGROUND MUSIC -->
+<audio id="bgMusic" loop preload="auto">
+<source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<button class="musicBtn" id="musicBtn" onclick="toggleMusic()">
+🎵 Play Music
+</button>
+
+<div id="floating"></div>
+
+<div class="wrap">
+
+<div class="top">
+<span>💜 A LITTLE APPRECIATION</span>
+<span id="label">01 / 05</span>
+</div>
+
+<div class="progress">
+<div class="fill" id="fill"></div>
+</div>
+
+<main>
+
+<section class="page active">
+<div class="panel">
+<div class="eyebrow">A LITTLE SURPRISE</div>
+<span class="art">💜</span>
+<h1>For Ma'am Ayesha</h1>
+<p>Some people make ordinary days brighter just by being the kind of person they are.</p>
+<p>I made a little something to say a big thank you.</p>
+<div class="envelope">
+<div class="seal">💌</div>
+</div>
+<p>Ready for a little purple magic?</p>
+</div>
+</section>
+
+<section class="page">
+<div class="panel">
+<div class="eyebrow">A NOTE JUST FOR YOU</div>
+<h2>One Little Letter 💌</h2>
+<p>Every lovely surprise starts with a message from the heart.</p>
+<div class="envelope">
+<div class="seal">💜</div>
+</div>
+<p>Here is a little note filled with appreciation, respect, and a whole lot of purple.</p>
+</div>
+</section>
+
+<section class="page">
+<div class="panel">
+<div class="eyebrow">WITH RESPECT AND GRATITUDE</div>
+<h2>A Heartfelt Thank You</h2>
+
+<div class="letter">
+<h3>Dear Ma'am Ayesha, 💜</h3>
+
+<p>Thank you for being such a wonderful teacher. Your patience, kindness, and the effort you put into teaching mean more than words can say.</p>
+
+<p>Thank you for guiding us, encouraging us, and making learning feel a little brighter. The care and dedication you bring to your work truly make a difference.</p>
+
+<p>I hope this little surprise brings a smile to your face, just as your kindness brings smiles to others.</p>
+
+<p>With respect, appreciation, and warm wishes,</p>
+<p><b>Your Student 💜</b></p>
+</div>
+</div>
+</section>
+
+<section class="page">
+<div class="panel">
+<div class="eyebrow">THE LITTLE THINGS THAT MATTER</div>
+<h2>Thank You For...</h2>
+<p>All the wonderful things that make a teacher truly special.</p>
+
+<div class="cards">
+<div class="card"><span>🌷</span><b>Your Patience</b></div>
+<div class="card"><span>✨</span><b>Your Encouragement</b></div>
+<div class="card"><span>📚</span><b>Your Dedication</b></div>
+</div>
+
+<p class="quote">"A great teacher leaves a little light in every student's heart."</p>
+<p>And that light stays long after the lesson ends.</p>
+</div>
+</section>
+
+<section class="page">
+<div class="panel">
+<div class="eyebrow">A LITTLE APPRECIATION TO KEEP</div>
+
+<div class="final">
+<span class="art">🌸💜🌸</span>
+<h2>Thank You, Ma'am Ayesha!</h2>
+
+<p>You are appreciated more than you know.</p>
+
+<p class="quote">The best teachers don't just teach a subject — they inspire hearts and minds.</p>
+
+<p>Wishing you happiness, beautiful moments, and all the kindness you share with others returned to you.</p>
+
+<p style="color:#ffe5a6;font-weight:bold">With Heartfelt Gratitude 💜</p>
+</div>
+
+<div class="share">
+<button class="btn" onclick="share()">💌 Share This Surprise</button>
+<button class="btn" onclick="restart()">↻ Watch Again</button>
+</div>
+
+<p id="shareNote">Share the website link or save this final card as a screenshot for your status.</p>
+</div>
+</section>
+
+</main>
+
+<div class="controls">
+<button class="btn" id="back" onclick="change(-1)" style="visibility:hidden">← Back</button>
+<button class="btn" id="next" onclick="change(1)">Next →</button>
+</div>
+
+<footer>MADE WITH APPRECIATION • PURPLE DREAM EDITION</footer>
+
+</div>
+
+<script>
+let current=0;
+const pages=document.querySelectorAll('.page');
+const fill=document.getElementById('fill');
+const label=document.getElementById('label');
+const back=document.getElementById('back');
+const next=document.getElementById('next');
+const music=document.getElementById('bgMusic');
+const musicBtn=document.getElementById('musicBtn');
+
+music.volume=0.35;
+
+function toggleMusic(){
+if(music.paused){
+music.play().then(()=>{
+musicBtn.innerHTML="🎵 Music Playing";
+}).catch(()=>{
+musicBtn.innerHTML="🎵 Tap to Play";
+});
+}else{
+music.pause();
+musicBtn.innerHTML="🔇 Music Paused";
+}
+}
+
+function showPage(n){
+current=Math.max(0,Math.min(pages.length-1,n));
+
+pages.forEach((p,i)=>{
+p.classList.toggle('active',i===current);
+});
+
+fill.style.width=((current+1)/pages.length*100)+'%';
+
+label.textContent=String(current+1).padStart(2,'0')
++' / '+String(pages.length).padStart(2,'0');
+
+back.style.visibility=current===0?'hidden':'visible';
+next.style.display=current===pages.length-1?'none':'inline-block';
+
+window.scrollTo({top:0,behavior:'smooth'});
+}
+
+function change(n){showPage(current+n)}
+function restart(){showPage(0)}
+
+async function share(){
+const note=document.getElementById('shareNote');
+
+const data={
+title:"A Little Appreciation for Ma'am Ayesha 💜",
+text:"A little surprise made with gratitude, warmth, and lots of purple.",
+url:location.href
+};
+
+if(navigator.share && location.protocol!=='file:'){
+try{
+await navigator.share(data);
+note.textContent="Thanks for sharing this little surprise 💜";
+return;
+}catch(e){}
+}
+
+try{
+await navigator.clipboard.writeText(location.href);
+note.textContent="Website link copied! Paste it into WhatsApp.";
+}catch(e){
+note.textContent="Upload this HTML to GitHub Pages, then share its public link.";
+}
+}
+
+const emojis=['✦','✧','💜','🌸','🦋'];
+const holder=document.getElementById('floating');
+
+for(let i=0;i<18;i++){
+const el=document.createElement('span');
+el.className='petal';
+el.textContent=emojis[Math.floor(Math.random()*emojis.length)];
+el.style.left=Math.random()*100+'vw';
+el.style.animationDuration=(14+Math.random()*22)+'s';
+el.style.animationDelay=(-Math.random()*28)+'s';
+holder.appendChild(el);
+}
+
+document.addEventListener('keydown',e=>{
+if(e.key==='ArrowRight')change(1);
+if(e.key==='ArrowLeft')change(-1);
+});
+
+showPage(0);
+</script>
+
+</body>
+</html>
